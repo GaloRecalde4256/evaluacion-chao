@@ -2,8 +2,9 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: evaluacion-chao
+  labels:
+    app.kubernetes.io/part-of: proyecto-final
 spec:
-  replicas: 1
   selector:
     matchLabels:
       app: evaluacion-chao
@@ -11,11 +12,19 @@ spec:
     metadata:
       labels:
         app: evaluacion-chao
+        app.kubernetes.io/part-of: proyecto-final
     spec:
       containers:
         - name: evaluacion-chao
-          image: galorecalde4256/evaluacion-chao:latest
+          image: galorecalde4256/evaluacion-chao:a2eb801c6b5a0ca98f80495e35262fced72238ec
           imagePullPolicy: Always
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              cpu: 200m
+              memory: 128Mi
           ports:
             - containerPort: 8000
           livenessProbe:
