@@ -1,0 +1,28 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: evaluacion-chao
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: evaluacion-chao
+  template:
+    metadata:
+      labels:
+        app: evaluacion-chao
+    spec:
+      containers:
+        - name: evaluacion-chao
+          image: galorecalde4256/evaluacion-chao:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8000
+          livenessProbe:
+            httpGet:
+              path: /live
+              port: 8000
+          readinessProbe:
+            httpGet:
+              path: /live
+              port: 8000
