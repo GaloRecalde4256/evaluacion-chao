@@ -127,12 +127,29 @@ no se repite `oc apply` manualmente.
 ## Entrega
 
 - [Informe de evaluacion del proyecto (Word)](Informe-evaluacion.docx).
+- Evidencias: [pipeline exitoso](evidencias/pipeline-chao.png),
+  [job de despliegue verde](evidencias/pipeline-chao-deploy.png),
+  [tag SHA en Docker Hub](evidencias/dockerhub-chao.png),
+  [pruebas Python locales](evidencias/pruebas-python-local.json) y
+  [salida de tests unitarios](evidencias/tests-unitarios.txt).
 - Repositorio: https://github.com/GaloRecalde4256/evaluacion-chao
 - Imagenes: https://hub.docker.com/r/galorecalde4256/evaluacion-chao/tags
 - Pipeline: https://github.com/GaloRecalde4256/evaluacion-chao/actions
-- Adjuntar capturas del tag SHA y de ambos jobs en verde.
+- Las capturas corresponden a una ejecucion exitosa identificada en el
+  informe; un nuevo push genera otra imagen y otro despliegue.
 - La URL HTTPS final pertenece a evaluacion-hola, no a chao.
   https://evaluacion-hola-galo-recalde-dev.apps.rm2.thpm.p1.openshiftapps.com/hola
 
 El codigo preparado no demuestra por si solo un despliegue correcto:
 comprueba la ejecucion y la respuesta real en OpenShift.
+
+### Estado de las pruebas locales (10/12/2026)
+
+Python 3.12.10: los 2 tests de chao y los 4 de hola aprobaron.
+Las 6 comprobaciones HTTP locales devolvieron estado 200 y el cuerpo
+esperado, incluida la comunicacion entre ambos servicios.
+
+Las pruebas Docker locales siguen pendientes: el cliente existe, pero
+no hay motor disponible y la instalacion de WSL requiere permisos de
+administrador. Las pruebas de contenedores en CI no sustituyen este paso.
+Tambien falta confirmar con el docente los nombres actuales de los repos.
