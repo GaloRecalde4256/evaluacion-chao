@@ -131,6 +131,7 @@ no se repite `oc apply` manualmente.
 - Pipeline: https://github.com/GaloRecalde4256/evaluacion-chao/actions
 - Adjuntar capturas del tag SHA y de ambos jobs en verde.
 - La URL HTTPS final pertenece a evaluacion-hola, no a chao.
+  https://evaluacion-hola-galo-recalde-dev.apps.rm2.thpm.p1.openshiftapps.com/hola
 
 El codigo preparado no demuestra por si solo un despliegue correcto:
 comprueba la ejecucion y la respuesta real en OpenShift.
