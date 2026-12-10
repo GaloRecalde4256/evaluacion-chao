@@ -126,6 +126,7 @@ no se repite `oc apply` manualmente.
 
 ## Entrega
 
+- [Guia practica de contenedores, Kubernetes y OpenShift (Word)](Guia-practica-contenedores-Kubernetes-OpenShift.docx).
 - [Informe de evaluacion del proyecto (Word)](Informe-evaluacion.docx).
 - Evidencias: [pipeline exitoso](evidencias/pipeline-chao.png),
   [job de despliegue verde](evidencias/pipeline-chao-deploy.png),
