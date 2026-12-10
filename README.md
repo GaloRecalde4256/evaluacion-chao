@@ -126,6 +126,7 @@ no se repite `oc apply` manualmente.
 
 ## Entrega
 
+- [Informe de evaluacion del proyecto (Word)](Informe-evaluacion.docx).
 - Repositorio: https://github.com/GaloRecalde4256/evaluacion-chao
 - Imagenes: https://hub.docker.com/r/galorecalde4256/evaluacion-chao/tags
 - Pipeline: https://github.com/GaloRecalde4256/evaluacion-chao/actions
